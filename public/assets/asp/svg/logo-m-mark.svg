@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 52" width="64" height="52" fill="none">
+  <!-- Stylized M Mark -->
+  <path d="M8 46L18 8h10l6 20L46 8h10L46 46H36l4-20-11 16h-4L21 26l-3 20H8z" fill="#08341B"/>
+  <path d="M27 8l7 20 8-12-4-8H27z" fill="#8CC63F" opacity="0.85"/>
+</svg>

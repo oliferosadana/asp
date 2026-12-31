@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Manual Book Admin Tenant — ASP Amanda Showcase Partner</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1F2A24;
+    font-size: 10.2pt;
+    line-height: 1.54;
+    margin: 0;
+  }
+  .cover {
+    background: #FAF6EE;
+    border: 1px solid #D8C9A8;
+    border-radius: 12px;
+    padding: 26px 26px 22px;
+    margin-bottom: 18px;
+  }
+  .badge {
+    display: inline-block;
+    background: #4F5B2A;
+    color: #FAF6EE;
+    font-size: 8.5pt;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 19.5pt;
+    color: #143D28;
+    margin: 0 0 6px;
+  }
+  .subtitle {
+    font-size: 10.2pt;
+    color: #4A5550;
+    margin: 0 0 12px;
+  }
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.3pt;
+    margin-top: 8px;
+  }
+  .meta-table td {
+    padding: 4px 8px;
+    border-top: 1px solid #E5DCC8;
+  }
+  .meta-table td:first-child {
+    width: 155px;
+    font-weight: 600;
+    color: #4A3E33;
+  }
+  h2 {
+    font-size: 12.6pt;
+    color: #14472E;
+    border-bottom: 2px solid #D8C9A8;
+    padding-bottom: 4px;
+    margin: 20px 0 9px;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 7px; }
+  ul, ol { margin: 0 0 9px; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .callout {
+    background: #F4ECDF;
+    border-left: 4px solid #4F5B2A;
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 9px 0 13px;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  .gold-box {
+    background: #FFF8E7;
+    border-left: 4px solid #B8892D;
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 9px 0 13px;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  table.grid {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.1pt;
+    margin: 8px 0 13px;
+    page-break-inside: avoid;
+  }
+  table.grid th {
+    background: #FAF6EE;
+    color: #4A3E33;
+    text-align: left;
+    padding: 6px 8px;
+    border: 1px solid #D8C9A8;
+    font-weight: 700;
+  }
+  table.grid td {
+    padding: 5.5px 8px;
+    border: 1px solid #E5DCC8;
+    vertical-align: top;
+  }
+  code {
+    background: #F3EFE6;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 8.8pt;
+  }
+  .shot {
+    margin: 8px 0 14px;
+    padding: 6px;
+    background: #FAF6EE;
+    border: 1px solid #D8C9A8;
+    border-radius: 8px;
+    page-break-inside: avoid;
+  }
+  .shot img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    border: 1px solid #E5DCC8;
+  }
+  .shot-cap {
+    font-size: 8.2pt;
+    color: #625547;
+    margin-top: 4px;
+    text-align: center;
+  }
+  .footer-note {
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid #D8C9A8;
+    font-size: 8.5pt;
+    color: #625547;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <span class="badge">PANDUAN KHUSUS ADMIN TENANT / ADMIN USER • V0.1.0</span>
+  <h1>Manual Book Admin Tenant</h1>
+  <p class="subtitle">ASP — Amanda Showcase Partner | Integrated Point of Sale &amp; Consignment Management System</p>
+  <table class="meta-table">
+    <tr><td>Peran Pengguna</td><td>Admin User / Admin Tenant (Pengelola Outlet &amp; Mitra Showcase)</td></tr>
+    <tr><td>Ruang Lingkup</td><td>Revenue, Laporan Stok, Outlet Induk, Mitra, Konsinyasi, Produk &amp; Harga, Kuota Kasir, Void &amp; Koreksi Shift</td></tr>
+    <tr><td>Akun Demo</td><td><code>schy.admin@brownies.id</code> (Password: <code>123456</code>)</td></tr>
+  </table>
+</div>
+
+<h2>1. Login &amp; Navigasi Sidebar</h2>
+<ol>
+  <li>Login menggunakan akun Admin User (<code>schy.admin@brownies.id</code>) atau pilih via tombol <strong>Masuk dengan SSO Amanda</strong>.</li>
+  <li>Gunakan <strong>Sidebar Kiri</strong> untuk berpindah antar halaman kerja.</li>
+  <li>Klik ikon tutup sidebar di pojok kanan atas sidebar untuk menyembunyikan sidebar agar tabel data tampil lebih lebar. Klik tombol <strong>Menu</strong> untuk menampilkannya kembali.</li>
+</ol>
+<div class="shot">
+  <img src="screenshots/login.png" alt="Halaman Login ASP" />
+  <div class="shot-cap">Gambar 1.1 — Halaman Login ASP Amanda Showcase Partner</div>
+</div>
+
+<h2>2. Revenue &amp; Ringkasan</h2>
+<ul>
+  <li><strong>Filter Laporan:</strong> Pilih preset cepat (<code>Hari Ini</code>, <code>7H</code>, <code>30H</code>, <code>Semua</code>) atau atur rentang tanggal, Tenant, Kasir, Produk, Metode Pembayaran, dan Status Transaksi.</li>
+  <li><strong>KPI Utama:</strong> Total Revenue (hanya transaksi <code>PAID</code> dikurangi void/refund), Jumlah Transaksi, Total Box Terjual, dan Rata-rata Nilai Transaksi.</li>
+  <li><strong>Analitik:</strong> Tabel ranking Revenue per Tenant/Kasir (beserta <code>%</code> pencapaian terhadap target harian dan status shift), Tren Harian, Produk Terlaris, dan Breakdown Metode Pembayaran.</li>
+</ul>
+<div class="shot">
+  <img src="screenshots/admin-revenue.png" alt="Menu Revenue Admin Tenant" />
+  <div class="shot-cap">Gambar 2.1 — Halaman Revenue &amp; Ringkasan Admin Tenant</div>
+</div>
+
+<h2>3. Ekspor Laporan (Excel <code>.xlsx</code>, CSV &amp; Cetak PDF)</h2>
+<p>Klik <strong>Ekspor Excel (.xlsx)</strong> di halaman Revenue, Laporan Stok, atau Transaksi untuk memilih cakupan workbook (seluruh data mengikuti filter aktif):</p>
+<table class="grid">
+  <thead>
+    <tr><th>Pilihan Ekspor</th><th>Sheet yang Dihasilkan</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Workbook Lengkap</strong></td><td>7 Sheet: <em>Ringkasan, Revenue Tenant, Detail Item, Stok &amp; Selisih, Rekonsiliasi Shift, Riwayat Harga, Audit Log</em>.</td></tr>
+    <tr><td><strong>Penjualan &amp; Detail Item</strong></td><td><em>Ringkasan, Revenue Tenant, Detail Item</em> (harga satuan dan sumber harga <code>Global</code> / <code>Khusus Tenant</code>).</td></tr>
+    <tr><td><strong>Stok &amp; Rekonsiliasi Shift</strong></td><td><em>Stok &amp; Selisih</em> dan <em>Rekonsiliasi Shift</em> (kas awal, kas sistem, kas fisik, selisih kas).</td></tr>
+    <tr><td><strong>Audit &amp; Perubahan Harga</strong></td><td><em>Riwayat Harga</em> dan <em>Audit Log</em>.</td></tr>
+  </tbody>
+</table>
+<p>Klik <strong>Cetak PDF</strong> untuk mencetak laporan resmi lengkap dengan header periode dan kolom tanda tangan.</p>
+
+<h2>4. Laporan Stok</h2>
+<p>Memantau pergerakan stok per shift (mendukung filter Tanggal Shift, Tenant, Kasir, dan Produk; klik <strong>Reset</strong> untuk menghapus filter):</p>
+<ul>
+  <li><strong>Awal &amp; Masuk:</strong> Stok fisik awal saat kasir buka shift + tambahan stok masuk/konsinyasi selama shift.</li>
+  <li><strong>Terjual &amp; Rusak/Exp:</strong> Pengurangan otomatis dari transaksi <code>PAID</code> + pengurangan rusak/expired/sample/retur.</li>
+  <li><strong>Sisa Sistem:</strong> <code>Awal + Masuk + Retur Void + Koreksi − Terjual − Rusak/Exp</code>.</li>
+  <li><strong>Fisik Akhir &amp; Selisih:</strong> Nilai <code>Fisik Akhir − Sisa Sistem</code> selain <code>0</code> ditandai merah agar segera diperiksa.</li>
+</ul>
+<div class="shot">
+  <img src="screenshots/admin-stok.png" alt="Menu Laporan Stok" />
+  <div class="shot-cap">Gambar 4.1 — Halaman Laporan Stok &amp; Selisih per Shift/Tenant</div>
+</div>
+
+<h2>5. Outlet Induk, Manajemen Mitra &amp; Retur Konsinyasi</h2>
+<ul>
+  <li><strong>Outlet Induk:</strong> Tambah, aktif/nonaktifkan data outlet induk/dapur penyuplai (kode, nama, lokasi, PIC, telepon).</li>
+  <li><strong>Manajemen Mitra:</strong> Daftarkan Tenant sebagai Mitra Showcase, hubungkan ke Outlet Induk, serta atur komisi/margin (<code>%</code>) dan status mitra.</li>
+  <li><strong>Retur &amp; Konsinyasi:</strong> Kirim barang konsinyasi dari Outlet Induk ke Mitra (jika shift mitra sedang terbuka, stok shift langsung bertambah). Verifikasi pengajuan retur dari kasir mitra dengan tombol <strong>Terima</strong> atau <strong>Tolak</strong>.</li>
+</ul>
+<div class="shot">
+  <img src="screenshots/admin-outlet-induk.png" alt="Menu Outlet Induk" />
+  <div class="shot-cap">Gambar 5.1 — Halaman Pengelolaan Outlet Induk</div>
+</div>
+<div class="shot">
+  <img src="screenshots/admin-mitra.png" alt="Menu Manajemen Mitra" />
+  <div class="shot-cap">Gambar 5.2 — Halaman Manajemen Mitra Showcase</div>
+</div>
+<div class="shot">
+  <img src="screenshots/admin-konsinyasi.png" alt="Menu Retur dan Konsinyasi" />
+  <div class="shot-cap">Gambar 5.3 — Halaman Pengiriman Konsinyasi &amp; Verifikasi Retur</div>
+</div>
+
+<h2>6. Tenant, Produk &amp; Aturan Harga</h2>
+<ul>
+  <li><strong>Tenant:</strong> Buat outlet baru, ubah nama/lokasi/target harian, atau aktif/nonaktifkan tenant.</li>
+  <li><strong>Produk &amp; Harga Global:</strong> Tambah produk brownies, edit detail/status aktif, atau ubah harga global.</li>
+  <li><strong>Harga Spesifik Tenant:</strong> Tetapkan harga khusus untuk tenant tertentu. Menghapus harga spesifik mengembalikan tenant tersebut ke harga global.</li>
+</ul>
+<div class="gold-box">
+  <strong>Aturan Harga:</strong> Mengubah harga global hanya berdampak pada tenant tanpa harga spesifik, dan perubahan harga hanya berlaku untuk transaksi berikutnya (transaksi lama tetap memakai harga saat kejadian). Semua perubahan tercatat di <strong>Riwayat Harga</strong>.
+</div>
+<div class="shot">
+  <img src="screenshots/admin-tenant.png" alt="Menu Tenant" />
+  <div class="shot-cap">Gambar 6.1 — Halaman Manajemen Tenant / Outlet</div>
+</div>
+<div class="shot">
+  <img src="screenshots/admin-produk.png" alt="Menu Produk dan Harga" />
+  <div class="shot-cap">Gambar 6.2 — Halaman Produk, Harga Global &amp; Harga Spesifik Tenant</div>
+</div>
+
+<h2>7. User &amp; Kuota Kasir</h2>
+<ul>
+  <li><strong>Ajukan Tambah User (Berbayar):</strong> Pilih tenant tujuan, jumlah user, nama &amp; email calon kasir, serta bukti transfer (bila bukti belum diisi saat pengajuan, gunakan tombol <strong>Upload Bukti</strong> di tabel riwayat). Permintaan masuk ke Admin Sistem untuk diverifikasi.</li>
+  <li><strong>Tambah dari Sisa Kuota:</strong> Jika masih ada slot kuota tersisa, Admin Tenant dapat langsung mengaktifkan kasir baru tanpa pengajuan baru.</li>
+  <li><strong>Bebaskan Slot Kuota:</strong> Menonaktifkan kasir otomatis membebaskan <code>1</code> slot kuota untuk dipakai user lain.</li>
+</ul>
+<div class="shot">
+  <img src="screenshots/admin-user-kuota.png" alt="Menu User dan Kuota" />
+  <div class="shot-cap">Gambar 7.1 — Halaman User Kasir, Kuota &amp; Pengajuan Tambah User</div>
+</div>
+
+<h2>8. Transaksi &amp; Void, Shift &amp; Audit Log</h2>
+<ul>
+  <li><strong>Void / Refund:</strong> Setujui atau tolak permintaan <code>VOID_PENDING</code> dari kasir, atau lakukan <code>REFUND</code> pada transaksi <code>PAID</code>. Revenue berkurang dan stok otomatis dikembalikan.</li>
+  <li><strong>Koreksi Shift Pasca-Tutup:</strong> Pada menu <strong>Shift &amp; Audit Log</strong>, klik <strong>Koreksi</strong> pada shift berstatus <code>closed</code> untuk mengubah kas fisik akhir dan penyesuaian stok (<code>+/- box</code> per produk) dengan alasan wajib yang tercatat di <strong>Audit Log</strong>.</li>
+</ul>
+<div class="shot">
+  <img src="screenshots/admin-transaksi.png" alt="Menu Transaksi dan Void" />
+  <div class="shot-cap">Gambar 8.1 — Halaman Transaksi &amp; Persetujuan Void / Refund</div>
+</div>
+<div class="shot">
+  <img src="screenshots/admin-shift-audit.png" alt="Menu Shift dan Audit Log" />
+  <div class="shot-cap">Gambar 8.2 — Halaman Riwayat Shift, Koreksi Pasca-Tutup &amp; Audit Log</div>
+</div>
+
+<div class="footer-note">
+  ASP — Amanda Showcase Partner (V0.1.0) • Manual Book Khusus Admin Tenant
+</div>
+</body>
+</html>

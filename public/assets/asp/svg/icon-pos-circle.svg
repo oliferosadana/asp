@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <circle cx="24" cy="24" r="24" fill="#32602F"/>
+  <!-- POS / Cash Register Icon -->
+  <g stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top display / receipt -->
+    <rect x="18" y="13" width="12" height="6" rx="1"/>
+    <line x1="21" y1="15.5" x2="27" y2="15.5"/>
+    <!-- Body / keypad -->
+    <path d="M16 19h16l2.5 8H13.5L16 19z"/>
+    <!-- Keypad dots -->
+    <line x1="18.5" y1="22.5" x2="20" y2="22.5"/>
+    <line x1="23.2" y1="22.5" x2="24.8" y2="22.5"/>
+    <line x1="28" y1="22.5" x2="29.5" y2="22.5"/>
+    <!-- Cash drawer base -->
+    <rect x="13.5" y="27" width="21" height="6" rx="1.2"/>
+    <line x1="21" y1="30" x2="27" y2="30"/>
+  </g>
+</svg>

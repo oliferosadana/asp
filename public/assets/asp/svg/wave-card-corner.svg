@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" fill="none">
+  <!-- Decorative bottom-right layered wave for login card -->
+  <path d="M0 60 C 48 58, 72 34, 118 32 C 155 30, 178 16, 200 0 L 200 60 Z" fill="#DDE684" opacity="0.7"/>
+  <path d="M40 60 C 82 54, 108 38, 148 36 C 174 35, 188 26, 200 16 L 200 60 Z" fill="#B5CC4B" opacity="0.65"/>
+</svg>

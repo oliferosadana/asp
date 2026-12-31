@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Manual Book Admin — ASP Amanda Showcase Partner</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1F2A24;
+    font-size: 10.2pt;
+    line-height: 1.52;
+    margin: 0;
+  }
+  .cover {
+    background: #FAF6EE;
+    border: 1px solid #D8C9A8;
+    border-radius: 12px;
+    padding: 26px 26px 22px;
+    margin-bottom: 18px;
+  }
+  .badge {
+    display: inline-block;
+    background: #4F5B2A;
+    color: #FAF6EE;
+    font-size: 8.5pt;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 19.5pt;
+    color: #143D28;
+    margin: 0 0 6px;
+  }
+  .subtitle {
+    font-size: 10.2pt;
+    color: #4A5550;
+    margin: 0 0 12px;
+  }
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.3pt;
+    margin-top: 8px;
+  }
+  .meta-table td {
+    padding: 4px 8px;
+    border-top: 1px solid #E5DCC8;
+  }
+  .meta-table td:first-child {
+    width: 155px;
+    font-weight: 600;
+    color: #4A3E33;
+  }
+  h2 {
+    font-size: 12.8pt;
+    color: #14472E;
+    border-bottom: 2px solid #D8C9A8;
+    padding-bottom: 4px;
+    margin: 20px 0 9px;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 10.6pt;
+    color: #231B14;
+    margin: 12px 0 5px;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 7px; }
+  ul, ol { margin: 0 0 9px; padding-left: 20px; }
+  li { margin-bottom: 3.5px; }
+  .callout {
+    background: #F4ECDF;
+    border-left: 4px solid #4F5B2A;
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 9px 0 13px;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  .gold-box {
+    background: #FFF8E7;
+    border-left: 4px solid #B8892D;
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 9px 0 13px;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  table.grid {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.1pt;
+    margin: 8px 0 13px;
+    page-break-inside: avoid;
+  }
+  table.grid th {
+    background: #FAF6EE;
+    color: #4A3E33;
+    text-align: left;
+    padding: 6px 8px;
+    border: 1px solid #D8C9A8;
+    font-weight: 700;
+  }
+  table.grid td {
+    padding: 5.5px 8px;
+    border: 1px solid #E5DCC8;
+    vertical-align: top;
+  }
+  code {
+    background: #F3EFE6;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 8.8pt;
+  }
+  .page-break { page-break-before: always; }
+  .footer-note {
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid #D8C9A8;
+    font-size: 8.5pt;
+    color: #625547;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <span class="badge">PANDUAN ADMINISTRATOR • V0.1.0</span>
+  <h1>Manual Book Admin (Admin Sistem &amp; Admin User)</h1>
+  <p class="subtitle">ASP — Amanda Showcase Partner | Integrated Point of Sale &amp; Consignment Management System</p>
+  <table class="meta-table">
+    <tr><td>Bagian I — Admin Sistem</td><td>Pengaturan tarif tambah user, verifikasi pembayaran, persetujuan permintaan user, kuota, &amp; audit sistem</td></tr>
+    <tr><td>Bagian II — Admin User</td><td>Dashboard revenue, laporan stok, outlet induk, mitra, konsinyasi, produk/harga, kuota kasir, void, &amp; koreksi shift</td></tr>
+    <tr><td>Akun Demo</td><td>Admin Sistem: <code>admin.sistem@brownies.id</code> | Admin User: <code>schy.admin@brownies.id</code> (Pass: <code>123456</code>)</td></tr>
+  </table>
+</div>
+
+<h2>BAGIAN I — PANDUAN ADMIN SISTEM (PLATFORM GOVERNANCE)</h2>
+<p>Admin Sistem bertugas mengelola tarif penambahan user kasir, kuota aktif, dan memverifikasi pembayaran dari Admin User. Admin Sistem <strong>tidak ikut mengelola</strong> produk brownies, harga jual, stok, maupun transaksi harian outlet.</p>
+
+<table class="grid">
+  <thead>
+    <tr><th>Menu Sidebar</th><th>Fungsi Utama</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Ringkasan &amp; Tarif</strong></td>
+      <td>Menampilkan 4 KPI platform (Total Admin User, Kasir Aktif, Permintaan Menunggu, Pendapatan Tambah User) serta form ubah <strong>Tarif Penambahan User Kasir</strong>. Perubahan tarif hanya berlaku untuk permintaan baru; permintaan yang sudah dibuat mengunci tarif saat diajukan.</td>
+    </tr>
+    <tr>
+      <td><strong>Permintaan User</strong></td>
+      <td>Daftar pengajuan tambah user kasir dari Admin User. Langkah verifikasi: klik <strong>Verifikasi</strong> pada pembayaran yang masuk &rarr; klik <strong>Setujui</strong> (kuota Admin User otomatis bertambah dan akun kasir langsung aktif dengan password default <code>123456</code>) atau <strong>Tolak</strong> (kuota tidak berubah, akun tidak dibuat).</td>
+    </tr>
+    <tr>
+      <td><strong>Kuota Admin User</strong></td>
+      <td>Melihat rincian jumlah outlet, kuota terpakai, sisa kuota, dan mengubah total kuota Admin User secara langsung (tidak boleh lebih kecil dari jumlah kasir aktif saat ini).</td>
+    </tr>
+    <tr>
+      <td><strong>Audit Sistem</strong></td>
+      <td>Riwayat audit seluruh perubahan tarif, verifikasi pembayaran, persetujuan/penolakan user, dan perubahan kuota.</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout">
+  <strong>Tips Navigasi:</strong> Pada tampilan desktop, klik ikon tutup sidebar di pojok kanan atas menu sidebar untuk menyembunyikan sidebar sehingga tabel data tampil lebih lebar. Klik tombol <strong>Menu</strong> di sebelah judul halaman untuk memunculkannya kembali.
+</div>
+
+<div class="page-break"></div>
+
+<h2>BAGIAN II — PANDUAN ADMIN USER (PUSAT / PENGELOLA OUTLET)</h2>
+<p>Admin User mengelola seluruh operasional outlet/tenant, produk, harga, mitra showcase, konsinyasi, kuota kasir, persetujuan void/refund, serta memantau revenue dan stok secara realtime.</p>
+
+<h3>1. Revenue &amp; Ringkasan</h3>
+<ul>
+  <li><strong>Filter Lengkap:</strong> Gunakan preset cepat (<code>Hari Ini</code>, <code>7H</code>, <code>30H</code>, <code>Semua</code>) atau pilih rentang tanggal manual, Tenant, Kasir, Produk, Metode Pembayaran, dan Status Transaksi.</li>
+  <li><strong>4 KPI Utama:</strong> Total Revenue (hanya transaksi <code>PAID</code>, dikurangi void/refund), Jumlah Transaksi, Total Box Terjual, dan Rata-rata Nilai Transaksi.</li>
+  <li><strong>Tabel &amp; Analitik:</strong> Ranking Revenue per Tenant/Kasir (beserta <code>%</code> pencapaian terhadap target harian dan status shift), Tren Harian, Produk Terlaris, dan Breakdown Metode Pembayaran.</li>
+</ul>
+
+<h3>2. Ekspor Laporan (Excel Multi-Sheet <code>.xlsx</code>, CSV &amp; PDF)</h3>
+<p>Klik tombol <strong>Ekspor Excel (.xlsx)</strong> di halaman Revenue, Laporan Stok, atau Transaksi untuk memilih cakupan workbook:</p>
+<table class="grid">
+  <thead>
+    <tr><th>Pilihan Ekspor</th><th>Isi Sheet yang Dihasilkan</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Workbook Lengkap</strong></td><td>7 Sheet: <em>Ringkasan, Revenue Tenant, Detail Item, Stok &amp; Selisih, Rekonsiliasi Shift, Riwayat Harga, Audit Log</em>.</td></tr>
+    <tr><td><strong>Penjualan &amp; Detail Item</strong></td><td><em>Ringkasan, Revenue Tenant, Detail Item</em> (mencantumkan harga satuan dan sumber harga: <code>Global</code> / <code>Khusus Tenant</code>).</td></tr>
+    <tr><td><strong>Stok &amp; Rekonsiliasi Shift</strong></td><td><em>Stok &amp; Selisih</em> serta <em>Rekonsiliasi Shift</em> (kas awal, kas sistem, kas fisik, selisih kas).</td></tr>
+    <tr><td><strong>Audit &amp; Perubahan Harga</strong></td><td><em>Riwayat Harga</em> dan <em>Audit Log</em>.</td></tr>
+  </tbody>
+</table>
+<p>Klik <strong>Cetak PDF</strong> untuk mencetak laporan resmi dengan header periode dan kolom tanda tangan <em>Admin User</em> &amp; <em>Supervisor/Owner</em>.</p>
+
+<h3>3. Laporan Stok</h3>
+<p>Memantau pergerakan stok per shift (mengikuti filter Tanggal Shift, Tenant, Kasir, dan Produk):</p>
+<ul>
+  <li><strong>Rumus Sisa Sistem:</strong> <code>Awal + Masuk + Retur Void + Koreksi − Terjual − Rusak/Exp</code>.</li>
+  <li><strong>Selisih:</strong> <code>Fisik Akhir − Sisa Sistem</code>. Nilai selain <code>0</code> ditandai merah agar segera diaudit.</li>
+</ul>
+
+<h3>4. Outlet Induk, Manajemen Mitra &amp; Retur Konsinyasi</h3>
+<ul>
+  <li><strong>Outlet Induk:</strong> Kelola data outlet induk/dapur penyuplai (kode, nama, lokasi, PIC, telepon, status aktif).</li>
+  <li><strong>Manajemen Mitra:</strong> Hubungkan Tenant ke Outlet Induk, tetapkan kode mitra, PIC, dan persentase komisi/margin (<code>%</code>).</li>
+  <li><strong>Retur &amp; Konsinyasi:</strong> Kirim barang konsinyasi ke mitra (jika shift mitra sedang buka, stok otomatis bertambah di POS). Pada bagian bawah, Admin User dapat memverifikasi pengajuan retur dari kasir mitra dengan tombol <strong>Terima</strong> atau <strong>Tolak</strong>.</li>
+</ul>
+
+<h3>5. Tenant, Produk &amp; Aturan Harga</h3>
+<ul>
+  <li><strong>Tenant:</strong> Tambah outlet baru, edit nama/lokasi/target harian, atau aktif/nonaktifkan tenant.</li>
+  <li><strong>Produk &amp; Harga Global:</strong> Tambah produk brownies baru, edit detail/status aktif, atau ubah harga global.</li>
+  <li><strong>Harga Spesifik Tenant:</strong> Tetapkan harga berbeda untuk tenant tertentu. Jika harga spesifik dihapus, tenant otomatis kembali mengikuti harga global.</li>
+</ul>
+<div class="gold-box">
+  <strong>Aturan Penting Harga:</strong> Perubahan harga global hanya memengaruhi tenant tanpa harga spesifik, dan hanya berlaku untuk transaksi berikutnya (transaksi lama tetap memakai harga saat kejadian). Seluruh perubahan tercatat di menu <strong>Riwayat Harga</strong>.
+</div>
+
+<h3>6. User &amp; Kuota Kasir</h3>
+<ul>
+  <li><strong>Ajukan Tambah User (Berbayar):</strong> Pilih tenant tujuan, jumlah user, nama &amp; email calon kasir, lalu kirim permintaan (total budget otomatis dikunci sesuai tarif saat itu). Bila bukti bayar belum diisi saat pengajuan, gunakan tombol <strong>Upload Bukti</strong> pada tabel riwayat permintaan.</li>
+  <li><strong>Tambah dari Sisa Kuota:</strong> Jika masih memiliki slot kuota tersisa, Admin User dapat langsung mengaktifkan kasir baru tanpa permintaan baru.</li>
+  <li><strong>Bebaskan Kuota:</strong> Menonaktifkan seorang kasir otomatis membebaskan <code>1</code> slot kuota yang bisa dipakai user lain.</li>
+</ul>
+
+<h3>7. Transaksi &amp; Void, Shift &amp; Audit Log</h3>
+<ul>
+  <li><strong>Persetujuan Void / Refund:</strong> Setujui atau tolak pengajuan <code>VOID_PENDING</code> dari kasir, atau lakukan <code>REFUND</code> pada transaksi <code>PAID</code>. Transaksi yang di-void/refund otomatis mengurangi revenue dan mengembalikan stok.</li>
+  <li><strong>Koreksi Shift Pasca-Tutup:</strong> Pada menu <strong>Shift &amp; Audit Log</strong>, klik <strong>Koreksi</strong> pada shift berstatus <code>closed</code> untuk menyesuaikan kas fisik akhir maupun stok (<code>+/- box</code> per produk) dengan alasan wajib yang tercatat di <strong>Audit Log</strong>.</li>
+</ul>
+
+<div class="footer-note">
+  ASP — Amanda Showcase Partner (V0.1.0) • Manual Book Admin Sistem &amp; Admin User
+</div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+name = "amanda-showcase-partner"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "./dist"
+
+[vars]
+# Isi di Dashboard Cloudflare Pages -> Settings -> Environment Variables:
+# SUPABASE_URL = "https://supabase.domain-anda.com"
+# SUPABASE_SERVICE_ROLE_KEY = "eyJ..."
+# JWT_SECRET = "ganti-dengan-random-secret-panjang"

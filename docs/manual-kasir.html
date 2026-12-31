@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Manual Book Kasir — ASP Amanda Showcase Partner</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 16mm 18mm 16mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1F2A24;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .cover {
+    background: #FAF6EE;
+    border: 1px solid #D8C9A8;
+    border-radius: 12px;
+    padding: 28px 28px 24px;
+    margin-bottom: 20px;
+  }
+  .badge {
+    display: inline-block;
+    background: #14472E;
+    color: #FAF6EE;
+    font-size: 8.5pt;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 20pt;
+    color: #143D28;
+    margin: 0 0 6px;
+  }
+  .subtitle {
+    font-size: 10.5pt;
+    color: #4A5550;
+    margin: 0 0 14px;
+  }
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    margin-top: 8px;
+  }
+  .meta-table td {
+    padding: 4px 8px;
+    border-top: 1px solid #E5DCC8;
+  }
+  .meta-table td:first-child {
+    width: 150px;
+    font-weight: 600;
+    color: #4A3E33;
+  }
+  h2 {
+    font-size: 13pt;
+    color: #14472E;
+    border-bottom: 2px solid #D8C9A8;
+    padding-bottom: 4px;
+    margin: 22px 0 10px;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 10.8pt;
+    color: #231B14;
+    margin: 12px 0 6px;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 0 0 10px; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .callout {
+    background: #F4ECDF;
+    border-left: 4px solid #4F5B2A;
+    padding: 9px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 10px 0 14px;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  .warn {
+    background: #FDEDEC;
+    border-left: 4px solid #C0392B;
+    padding: 9px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 10px 0 14px;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  table.grid {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.3pt;
+    margin: 8px 0 14px;
+    page-break-inside: avoid;
+  }
+  table.grid th {
+    background: #FAF6EE;
+    color: #4A3E33;
+    text-align: left;
+    padding: 7px 9px;
+    border: 1px solid #D8C9A8;
+    font-weight: 700;
+  }
+  table.grid td {
+    padding: 6px 9px;
+    border: 1px solid #E5DCC8;
+    vertical-align: top;
+  }
+  code {
+    background: #F3EFE6;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 9pt;
+  }
+  .shot {
+    margin: 8px 0 14px;
+    padding: 6px;
+    background: #FAF6EE;
+    border: 1px solid #D8C9A8;
+    border-radius: 8px;
+    page-break-inside: avoid;
+  }
+  .shot img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    border: 1px solid #E5DCC8;
+  }
+  .shot-cap {
+    font-size: 8.3pt;
+    color: #625547;
+    margin-top: 4px;
+    text-align: center;
+  }
+  .footer-note {
+    margin-top: 24px;
+    padding-top: 10px;
+    border-top: 1px solid #D8C9A8;
+    font-size: 8.5pt;
+    color: #625547;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <span class="badge">PANDUAN OPERASIONAL KASIR • V0.1.0</span>
+  <h1>Manual Book Kasir (Tenant / Mitra Showcase)</h1>
+  <p class="subtitle">ASP — Amanda Showcase Partner | Integrated Point of Sale &amp; Consignment Management System</p>
+  <table class="meta-table">
+    <tr><td>Peran Pengguna</td><td>Kasir Tenant / Mitra Showcase</td></tr>
+    <tr><td>Ruang Lingkup</td><td>Buka Shift, Transaksi POS, Mode Offline, Stok Shift, Konsinyasi &amp; Retur, Tutup Shift</td></tr>
+    <tr><td>Hak Akses</td><td>Hanya dapat melihat dan mengelola data pada tenant/outlet miliknya sendiri</td></tr>
+  </table>
+</div>
+
+<h2>1. Login &amp; Akses Akun Kasir</h2>
+<ol>
+  <li>Buka aplikasi POS di browser (default lokal: <code>http://localhost:3001</code>).</li>
+  <li>Masukkan <strong>Email / Username</strong> dan <strong>Password</strong> yang telah diaktifkan oleh Admin User (password default demo: <code>123456</code>).</li>
+  <li>Centang <strong>Ingat saya</strong> bila menggunakan perangkat kasir tetap agar email tersimpan otomatis.</li>
+  <li>Untuk pengujian cepat, klik tombol <strong>Masuk dengan SSO Amanda</strong> lalu pilih salah satu akun kasir demo:
+    <ul>
+      <li><code>kasir.kemang@brownies.id</code> — Outlet Kemang (siap uji alur Buka Shift dari nol)</li>
+      <li><code>kasir.dago@brownies.id</code> — Outlet Bandung Dago (memiliki contoh harga khusus tenant)</li>
+      <li><code>kasir.sby@brownies.id</code> — Outlet Surabaya</li>
+    </ul>
+  </li>
+</ol>
+<div class="callout">
+  <strong>Batasan Peran Kasir:</strong> Kasir tidak dapat mengubah harga jual brownies, tidak dapat melihat data tenant lain, dan tidak dapat menghapus riwayat pergerakan stok.
+</div>
+<div class="shot">
+  <img src="screenshots/login.png" alt="Halaman Login ASP Amanda Showcase Partner" />
+  <div class="shot-cap">Gambar 1.1 — Halaman Login ASP Amanda Showcase Partner &amp; SSO Amanda</div>
+</div>
+
+<h2>2. Buka Shift &amp; Input Stok Awal</h2>
+<p>Setiap kali memulai shift baru (ketika belum ada shift aktif), sistem akan menampilkan halaman <strong>Buka Shift</strong>:</p>
+<ol>
+  <li>Hitung uang tunai di laci kasir lalu masukkan ke kolom <strong>Kas Awal di Laci (Rp)</strong>.</li>
+  <li>Hitung stok fisik brownies yang tersedia di showcase/outlet, lalu input jumlahnya (dalam <strong>box</strong>) pada kolom <strong>Stok Awal (Box)</strong> untuk setiap produk.</li>
+  <li>Periksa kolom <strong>Harga Tenant</strong> (produk bertanda <code>[Khusus]</code> menggunakan harga spesifik outlet Anda, lainnya menggunakan harga global).</li>
+  <li>Klik <strong>Konfirmasi Buka Shift &amp; Kunci Stok Awal</strong>. Setelah dikonfirmasi, stok awal terkunci dan layar POS siap menerima transaksi.</li>
+</ol>
+<div class="shot">
+  <img src="screenshots/kasir-buka-shift.png" alt="Halaman Buka Shift Kasir" />
+  <div class="shot-cap">Gambar 2.1 — Form Buka Shift &amp; Input Stok Awal Fisik per Produk</div>
+</div>
+
+<h2>3. Melakukan Transaksi Penjualan (POS Kasir)</h2>
+<p>Setelah shift dibuka, tab utama <strong>Kasir (POS)</strong> tampil dalam mode kasir dua kolom:</p>
+<ol>
+  <li><strong>Pilih Produk (Panel Kiri):</strong> Gunakan kotak pencarian <em>"Cari varian brownies..."</em> atau klik langsung kartu produk brownies. Setiap klik menambah <code>1 box</code> ke keranjang. Produk dengan <code>Stok 0</code> otomatis nonaktif dan tidak bisa dijual.</li>
+  <li><strong>Atur Keranjang (Panel Kanan):</strong> Gunakan tombol <code>+</code> / <code>-</code> untuk mengubah jumlah, ikon hapus untuk membatalkan item, atau <strong>Reset</strong> untuk mengosongkan keranjang.</li>
+  <li><strong>Pilih Metode Pembayaran:</strong> Pilih salah satu dari <code>Tunai</code>, <code>QRIS</code>, <code>Transfer</code>, atau <code>Debit/E-Wallet</code>.</li>
+  <li><strong>Pembayaran Tunai:</strong> Gunakan tombol cepat (<code>Pas</code>, <code>50rb</code>, <code>100rb</code>, <code>200rb</code>) atau ketik nominal uang diterima. Kembalian dihitung otomatis.</li>
+  <li>Klik <strong>BAYAR SEKARANG</strong>. Transaksi berstatus <code>PAID</code>, stok otomatis berkurang, omzet bertambah realtime, dan jendela <strong>Struk</strong> muncul (klik <strong>Cetak</strong> untuk mencetak struk).</li>
+</ol>
+<div class="shot">
+  <img src="screenshots/kasir-pos.png" alt="Layar POS Kasir" />
+  <div class="shot-cap">Gambar 3.1 — Terminal Kasir (POS): Katalog Produk Kiri &amp; Keranjang Pembayaran Kanan</div>
+</div>
+
+<h2>4. Mode Offline &amp; Sinkronisasi Otomatis</h2>
+<p>Aplikasi mendukung transaksi POS saat koneksi internet/server terputus:</p>
+<table class="grid">
+  <thead>
+    <tr><th>Status Koneksi</th><th>Perilaku Sistem</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Online</strong> (Hijau)</td>
+      <td>Semua transaksi dan pergerakan stok langsung tersimpan ke server dan tampil realtime di dashboard Admin User.</td>
+    </tr>
+    <tr>
+      <td><strong>Offline Mode</strong> (Kuning)</td>
+      <td>Kasir tetap dapat melakukan transaksi POS dan mencatat Stok Masuk/Rusak menggunakan data cache lokal. Struk tercetak dengan nomor sementara <code>OFF-xxxx</code> dan label <em>Menunggu Sinkronisasi</em>.</td>
+    </tr>
+    <tr>
+      <td><strong>Sinkronisasi</strong></td>
+      <td>Begitu internet kembali online, antrean otomatis dikirim ke server. Kasir juga dapat menekan tombol <strong>Sinkron (N)</strong> di bar atas.</td>
+    </tr>
+  </tbody>
+</table>
+<div class="warn">
+  <strong>Perhatian:</strong> Proses <strong>Buka Shift</strong>, <strong>Tutup Shift</strong>, <strong>Ajukan Void</strong>, dan <strong>Retur Konsinyasi</strong> memerlukan koneksi online. Jika masih ada transaksi offline yang belum tersinkron, tekan <strong>Sinkron</strong> terlebih dahulu sebelum menutup shift.
+</div>
+
+<h2>5. Mencatat Stok Shift (Barang Masuk &amp; Rusak/Expired)</h2>
+<p>Gunakan tab <strong>Stok Shift</strong> apabila ada pergerakan barang di tengah shift (setelah stok awal terkunci):</p>
+<ul>
+  <li><strong>Stok Masuk:</strong> Pilih produk &rarr; klik <strong>Stok Masuk</strong> &rarr; isi jumlah box dan keterangan sumber (misal: <em>Kiriman Dapur Pusat</em> atau <em>Tambahan Sore</em>) &rarr; klik <strong>Simpan</strong>.</li>
+  <li><strong>Rusak / Exp:</strong> Pilih produk &rarr; klik <strong>Rusak / Exp</strong> &rarr; isi jumlah box dan alasan wajib (<em>rusak</em>, <em>expired</em>, <em>sample</em>, atau <em>hilang</em>) &rarr; klik <strong>Simpan</strong>.</li>
+</ul>
+<p>Seluruh riwayat pergerakan stok shift tampil di tabel sebelah kanan dan tidak dapat dihapus oleh kasir.</p>
+<div class="shot">
+  <img src="screenshots/kasir-stok.png" alt="Tab Stok Shift Kasir" />
+  <div class="shot-cap">Gambar 5.1 — Pencatatan Stok Masuk / Rusak &amp; Riwayat Pergerakan Stok Shift</div>
+</div>
+
+<h2>6. Konsinyasi &amp; Retur Mitra</h2>
+<p>Pada tab <strong>Konsinyasi &amp; Retur</strong>, kasir dapat:</p>
+<ol>
+  <li>Melihat daftar <strong>Kiriman Konsinyasi Masuk</strong> dari Outlet Induk (nomor konsinyasi, produk, jumlah kirim, jumlah retur, status).</li>
+  <li>Mengajukan <strong>Retur Konsinyasi</strong> untuk barang tidak laku atau mendekati expired: pilih nomor konsinyasi (opsional), pilih produk, masukkan jumlah retur (box), dan isi alasan retur lalu klik <strong>Kirim Retur</strong>. Stok shift otomatis berkurang dan pengajuan menunggu verifikasi Admin User.</li>
+</ol>
+<div class="shot">
+  <img src="screenshots/kasir-konsinyasi.png" alt="Tab Konsinyasi &amp; Retur Kasir" />
+  <div class="shot-cap">Gambar 6.1 — Daftar Kiriman Konsinyasi Masuk &amp; Form Pengajuan Retur</div>
+</div>
+
+<h2>7. Riwayat Transaksi, Omzet &amp; Pengajuan Void</h2>
+<p>Pada tab <strong>Riwayat &amp; Omzet</strong>, kasir dapat memantau:</p>
+<ul>
+  <li>Ringkasan <strong>Revenue Hari Ini</strong>, <strong>Revenue Shift</strong>, <strong>Total Transaksi &amp; Box</strong>, serta pencapaian <strong>Target Harian</strong> tenantnya sendiri.</li>
+  <li>Daftar transaksi lengkap dengan tombol <strong>Struk</strong> (cetak ulang) dan tombol <strong>Void</strong> untuk transaksi berstatus <code>PAID</code>. Setelah mengisi alasan void, status berubah menjadi <code>VOID_PENDING</code> hingga disetujui oleh Admin User.</li>
+</ul>
+<div class="shot">
+  <img src="screenshots/kasir-riwayat.png" alt="Tab Riwayat &amp; Omzet Kasir" />
+  <div class="shot-cap">Gambar 7.1 — Dashboard Omzet Tenant &amp; Riwayat Transaksi Kasir</div>
+</div>
+
+<h2>8. Tutup Shift &amp; Rekonsiliasi Akhir</h2>
+<ol>
+  <li>Pastikan seluruh transaksi offline (bila ada) sudah tersinkronisasi.</li>
+  <li>Buka tab <strong>Tutup Shift</strong>.</li>
+  <li>Hitung uang tunai fisik di laci dan masukkan ke kolom <strong>Uang Tunai Fisik di Laci (Rp)</strong>. Sistem langsung menampilkan <strong>Selisih Kas</strong> terhadap <code>Kas Awal + Penjualan Tunai</code>.</li>
+  <li>Hitung stok fisik akhir setiap produk brownies di showcase dan masukkan ke kolom <strong>Fisik Akhir</strong>. Sistem membandingkan otomatis dengan <strong>Sisa Sistem</strong> (<code>Awal + Masuk - Terjual - Rusak</code>) untuk menghitung <strong>Selisih Stok</strong>.</li>
+  <li>Klik <strong>Konfirmasi Tutup Shift</strong>. Data shift terkunci dan ringkasan shift yang baru ditutup akan ditampilkan. Koreksi setelah tutup shift hanya dapat dilakukan oleh Admin User.</li>
+</ol>
+<div class="shot">
+  <img src="screenshots/kasir-tutup-shift.png" alt="Tab Tutup Shift Kasir" />
+  <div class="shot-cap">Gambar 8.1 — Tutup Shift &amp; Rekonsiliasi Otomatis Kas / Stok Akhir</div>
+</div>
+
+<div class="footer-note">
+  ASP — Amanda Showcase Partner (V0.1.0) • Manual Book Kasir
+</div>
+</body>
+</html>
